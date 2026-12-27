@@ -1,0 +1,16 @@
+# Blender MTL File: 'ESPA Standard.blend'
+# Material Count: 1
+
+newmtl ESPA_ChampagneGold
+Ns 180.000004
+Ka 1.000000 1.000000 1.000000
+Kd 0.750000 0.650000 0.410000
+Ks 0.650000 0.650000 0.650000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump ESPA_Normal.png
+map_Kd ESPA_ChampagneGold_Diffuse.png
+map_Ns ESPA_Roughness.png
+refl ESPA_Metallic.png
